@@ -1,0 +1,39 @@
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.Form1.resources
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.Properties.Resources.resources
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.csproj.GenerateResource.Cache
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\bin\Debug\stu mag sys.exe
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\bin\Debug\stu mag sys.pdb
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.exe
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.pdb
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.main.resources
+D:\Nandhakumar document\project\dot net\pro\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.student.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.exe
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.pdb
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\bin\Debug\stu mag sys.exe
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\bin\Debug\stu mag sys.pdb
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.course.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.Form1.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.main.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.Properties.Resources.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.student.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.csproj.GenerateResource.Cache
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.csprojResolveAssemblyReference.cache
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.view.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.details.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.display.resources
+D:\Nandhakumar document\project\dot net\pro jet\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.marks.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.exe
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.pdb
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\bin\Debug\stu mag sys.exe
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\bin\Debug\stu mag sys.pdb
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.csprojResolveAssemblyReference.cache
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.course.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.details.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.display.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.Form1.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.main.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.marks.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.Properties.Resources.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.student.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu_mag_sys.view.resources
+D:\Nandhakumar document\project\dot net\stu mag sys\stu mag sys\obj\x86\Debug\stu mag sys.csproj.GenerateResource.Cache
